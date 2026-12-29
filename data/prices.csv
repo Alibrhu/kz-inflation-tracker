@@ -83705,3 +83705,473 @@ date,store,product_id,name,price_kzt,subcategory,out_of_stock,on_promo
 2026-12-28,MaxMarket,96cee7df-2fd4-4b41-a09a-8834edede594,Пельмени Tez Tez с говядиной 500гр,2510.0,"Пельмени, вареники",False,False
 2026-12-28,MaxMarket,3a0f5daf-02cb-4ea5-a11a-302d18eedc43,Вареники Деревенские картофель/грибы дом.,1225.0,"Пельмени, вареники",False,False
 2026-12-28,MaxMarket,083f7054-b7f3-41b8-bdfb-eb88e949703a,Пельмени Деревенские с кониной дом.,2105.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,490f130f-fd42-4685-8c88-510fdb028e1f,*ЛБП Buldak Carbonara 140г,1120.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,9457793f-7cfe-41b0-8632-5fbff6bf3f22,ЛБП Мастер кан 140гр чашка,915.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,d6eb98b2-4175-4c7d-8446-79b7a6f3eb15,ЛБП Ramen Samyang 120гр,920.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,05a49ece-d4b0-41c4-a068-1cf183456191,ЛБП Мастер Кан 100гр пакет,505.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,152cf5ee-0838-4b7f-9973-fbd6820ffdf0,ЛБП Buldak Quatro cheese Ramen 145г,1120.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,c7f49de0-00d6-49f1-86fe-095d32503030,ЛБП Big Bon курица/сальса 75г,225.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,452a4176-f053-4d8e-852f-5508bdb691a2,ЛБП Samyang cheese 120гр,1150.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,a1b16bce-04a8-4692-a5c3-69399353c948,ЛБП Роллтон по-домашнему куриный лоток 90г,400.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,e1be1ffa-91c6-4066-acbb-6431b4f9a746,ЛБП Роллтон по-домашнему кур.остр.лот. 90гр,400.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,80ec8cbe-fefc-4563-a2b4-328281814387,ЛБП BigBon острая говядина 75г,225.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,ff98519b-1fc2-4de2-9523-c2efb54907f1,ЛБП Роллтон куриный 60гр,165.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,7ada47ea-10c2-4175-8d7a-bf0d1fc4c1a3,ЛБП Роллтон по-домашнему курин. 85гр,230.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,57130763-d0f0-4bfe-8803-82ae794f03c9,ЛБП Роллтон по-домашнему гов.остр.лот. 90гр,405.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,68be78ff-61c9-409a-9093-fcd801a5322e,ЛБП Big Bon томатный с базиликом 75г,225.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,067e792a-975a-4f04-a88d-ef4070d4af93,*ЛБП Buldak Ramen-cheese 140г,1145.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,f36688e8-1917-46cd-adc5-494c0bd9f6c1,ЛБП Роллтон со вкусом говядины 60гр,150.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,4bac8c7a-a5a9-4166-a9d9-9cbe6b161bde,ЛБП Мастер Кан 7 пряных перцев 95г,410.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,44c8c8b6-4c9d-451d-8eeb-0cd00eadf4d7,ЛБП Роллтон по-домашнему остр.кур. 85гр,240.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,f59f3bd1-cf93-47e5-b97e-6c094e31fcd8,ЛБП Wonderpokki Cheese Topokki 120гр,1865.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,6382583f-ee64-4905-8962-e7fea097beba,ЛБП Ролтон по-домашнему острая говядина 85г,240.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,d8f9936b-d3e2-485f-a913-dc17181ccfa0,ЛБП Роллтон по-домашнему с говядиной 85г,230.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,a853149a-62fe-48b0-9580-4b728ab3ea6b,ЛБП Роллтон Говядина с огненно-острым чили 100гр лоток,475.0,Лапша Быстрого Приготовления,False,False
+2026-12-29,MaxMarket,56f82c2f-fd18-4db0-b215-e426870c7eec,Чай Piala Gold черный Кения 25шт,625.0,Чай,False,False
+2026-12-29,MaxMarket,69a7aa2c-36e5-4597-9fd9-2838b6d48c09,Чай Tess Pleasure черный 100г,1005.0,Чай,False,False
+2026-12-29,MaxMarket,807bcb29-edd2-4e95-8a28-e461ba4649e0,Чай Ahmad Tea Классический 100гр,890.0,Чай,False,False
+2026-12-29,MaxMarket,30d5e1d0-df66-4a01-b36f-4b0a8739a30f,Чай Ahmad Tea. Классический черный чай 25шт/уп,645.0,Чай,False,False
+2026-12-29,MaxMarket,b26f44ef-67fd-462a-ac33-563c2c1d6f22,Чай Tess Lime зелен. 100гр,1315.0,Чай,False,False
+2026-12-29,MaxMarket,8a96e112-faa9-4ec9-a21c-b065223cef07,Чай Tess Рleasure черный шиповник/яблоко 200г,2430.0,Чай,False,False
+2026-12-29,MaxMarket,9f67f815-c5a9-4659-8b37-40e86bdbacb2,Чай Piala Gold черн. кенийский гранул. 100гр,765.0,Чай,False,False
+2026-12-29,MaxMarket,ddfd1679-0de5-4684-96a7-6352d890c469,Чай Lipton мята пирамидки 20шт,990.0,Чай,False,False
+2026-12-29,MaxMarket,d1e3136a-f367-4179-858d-9c8c019d11e8,Чай Greenfield Golden Ceylon черн. 100гр,1775.0,Чай,False,False
+2026-12-29,MaxMarket,0cceecbb-21b8-413a-98de-bbb005e9702c,Мука Царь в/с 2кг,1160.0,Мука,False,False
+2026-12-29,MaxMarket,2fcae8e5-02a9-44cc-8a25-7b1ba973674c,Мука Makfa обогощенная 2кг,1150.0,Мука,False,False
+2026-12-29,MaxMarket,c100e518-5005-4bd7-8145-20732cfd1b72,Огурцы Aydinov маринованые 1л,950.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,d36edc38-221e-4489-9742-a0b9174066d5,Огурцы маринованные 3 желания 720мл,1525.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,c1d77c8a-b03a-4746-84eb-036d90f0a665,Горошек Bonduelle зеленый 212г ж/б,795.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,2387d5df-f02c-4274-af3c-bb047fd716a3,Кукуруза 3 желания 340гр,850.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,07b603fb-ca11-457e-86a3-668628d3cdeb,Корнишоны Bonduelle маринованные 580мл ст/б,1865.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,65f44fa1-f0c7-4e23-ba80-7b5d158131e7,Кукуруза Bonduelle молодая 425г,1440.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,87407b7c-7bdf-482a-8526-88d44d84957f,Грибы Вешенки домашние маринованые 1л,2250.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,d96f81c3-ba46-4165-976c-fbe95017dac9,Фасоль красная Bonduelle ж/б 400г,1220.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,6b33af19-3e4e-462b-a418-2a6888e74c52,Горошек зеленый 3 желания 350гр,840.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,3e94674e-9da5-429c-873c-2508c465c16d,Огурцы Marinelle деликатесные 1л 9-12см,1620.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,be1ae48b-8baa-48cd-a38b-7e7f568efcd6,Кукуруза Bonduelle сладкая 425мл,1435.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,36367f3b-1e8c-4a00-84c1-b8fb4ce74302,Маслины Bonduelle без косточки 300г,1515.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,a5b183a4-f7ea-4fdb-908f-b689abd05859,Икра Marinelle кабачковая нежная 500мл ст/б,1680.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,e377a3c1-16ae-4138-acbf-1ac27678efe3,Икра Дядя Ваня из баклажанов по-балкански 460гр,1725.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,992a15cb-3afa-44ca-8796-314b2c7d6fd7,Горошек Globus зелен.245г,895.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,fc8123c8-8f8c-4d84-bff7-56cee7c614fc,Корнишоны Дядя Ваня по-французски 460г ст/б,1660.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,da92c76c-005b-43ff-8d18-a8c9e9337af0,Закусочка Дядя Ваня Лютеница из печеных овощей 370гр,1280.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,0d2648c2-e46f-4265-bda4-1e6fd73a19a2,Лечо Дядя Ваня Закарпатское 680мл,1665.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,b5e5a480-d034-48a6-8ff5-4499159fbba7,Оливки Bonduelle без косточки 300г,1745.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,3a29d491-558e-4047-b151-1af455348fac,Закусочка Дядя Ваня по-тоскански 460г ст/б,1610.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,7a1f737c-90d3-4a55-8c26-0f5c3404460b,Горошек зеленый Bonduelle нежный 425мл,1205.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,87f8b7e6-3216-4264-92a4-1503bc7069e7,Горошек зеленый Дядя Ваня консервированый 400г,860.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,301612ef-d32e-4608-83c1-58e2e721efb0,Кукуруза Дядя Ваня консервированная 425мл,895.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,6c6dec1b-fd5b-4453-8a37-27636b2244d5,Оливки Bonduelle с косточкой 300г,1530.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,2a8d2c9d-2025-45cf-9fb1-3d6d9ea93544,Икра Дядя Ваня из обжар.кабачков 460г ст/б,1080.0,Овощные консервы,False,False
+2026-12-29,MaxMarket,fa079aa5-d8ec-4cc7-a87a-2cd437b53222,Порошок Миф автомат мороз.свеж. 400гр,595.0,Порошки и гели,False,False
+2026-12-29,MaxMarket,a84c28a3-869f-499b-8ceb-a367b8a88d32,Порошок Миф авт. Свежий цвет 1кг,1235.0,Порошки и гели,False,False
+2026-12-29,MaxMarket,eec8856f-0c95-4e32-9ca1-1ffeef79c048,Гель Мама Знает для стирки 2л,4315.0,Порошки и гели,False,False
+2026-12-29,MaxMarket,97dd1e58-980b-41d7-be73-0363a12a17df,Порошок Миф для ручн.стирки мороз. свеж. 400гр,850.0,Порошки и гели,False,False
+2026-12-29,MaxMarket,e4eeaa60-1d17-4f30-9f35-a0ebdfd9e5b3,Кондиционер д/белья Bingo starry night 1л,1360.0,Порошки и гели,False,False
+2026-12-29,MaxMarket,eca34d96-4926-4e31-9c9b-5c7170334a54,Порошок Миф мороз. свеж. ручная стирка 1.8кг,2160.0,Порошки и гели,False,False
+2026-12-29,MaxMarket,40a6959e-22b3-4a7e-afb7-e1bf84ce1235,Самса Tez-Tez с курицей 1шт,305.0,Выпечка,False,False
+2026-12-29,MaxMarket,e30572ae-c04b-47a0-a6a1-31f81469aa4b,Самса Tez-Tez Говядина 1шт,355.0,Выпечка,False,False
+2026-12-29,MaxMarket,f753fb4f-6437-4008-ae88-e23331132de8,Самса Tez-Tez с мясо/тыква 1шт,305.0,Выпечка,False,False
+2026-12-29,MaxMarket,50fb2479-74c2-415b-8a4d-9f1f4337cd7a,Пирожок Tez-Tez с картофелем 1шт,345.0,Выпечка,False,False
+2026-12-29,MaxMarket,c27f45f2-0a2e-44f6-9194-a0b9769128df,Напиток Coca-Cola газированный 1 л,745.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,c32dc6cd-bc56-4277-b693-4b32987779be,*Напиток Pepsi 1л,755.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,86bdf683-580f-48d4-b08d-a33f3d7dba51,*Напиток Pepsi 1.5л,805.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,54a13faa-c970-446d-af5b-10f15c8bd0c0,*Напиток Fanta orange 1л,745.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,06f586a9-571d-4e1f-b505-665623d94db6,Витамин C Riksamin 250мл ж/б,430.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,3d3d0dba-04f3-498f-927e-d868fc711fea,Напиток Sprite б/алк. 2л,1060.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,50061ffa-3c9d-429b-a8cd-ec7560cfb732,Лимонад Буратино Визит 1л,605.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,5214489d-e78d-4856-aceb-eefe2617c740,"Лимонад Златояр ст/б 0,5л",565.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,051eee5f-6a28-4bca-9ba4-c6217f6b442b,"Лимонад Borjomi тархун 0,33л ж/б",865.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,20de2fd1-edb8-4587-aeec-113fbacaf433,Напиток Coca Cola 2.5л,1025.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,26e11069-3e16-4d12-8fcf-5cd4192f29f0,Лимонад Holiday 2л,995.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,2b900fa6-7712-4071-9734-66e73facd9dc,Лимонад Златояр дюшес 0.5л,565.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,4792c820-17f4-4967-a27e-6b7d4f646b65,"Лимонад Holiday 1,5л",880.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,f4fc0abe-934d-437e-9d34-e6ffad754d79,Напиток 7up с/газ. 1л,785.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,07fe6706-6cc0-4353-91e4-3f1ff723eb7e,Лимонад Златояр буратино 0.5л,565.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,705ce547-f509-4c25-9925-2cb1f65d909e,Лимонад Златояр тархун ст/б 0.5л,565.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,32dc8696-6e48-4912-a579-6c76089fa0b7,"Напиток Fanta апельсин 0,45л ж/б",535.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,5ad88f30-cec2-4779-a16b-274feb5ce71e,Лимонад Буратино Визит 1.5л,740.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,6081f097-1b82-438a-a0be-78a6541bbef5,Напиток Ascania груша 0.5л ст/б,625.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,ff1ccd47-1b11-4d36-bb80-0852298316e0,"Лимонад Borjomi цитрус 0,5л ст/б",1225.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,87e9b3f8-bb39-435e-809b-8ad1c4cb3fa6,"Лимонад Borjomi груша 0,5л ст/б",1225.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,d68e0155-3c07-4809-8321-473057ad238e,"Лимонад Borjomi груша 0,33л ж/б",865.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,1bc75b7a-9c2b-4fd0-8f54-e8330616eeb2,Лимонад Легенда Визит 1.5л,740.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,7fa37ef5-92a8-4b8d-b815-8fad842e0efb,"Лимонад Borjomi цитрус 0,33л ж/б",865.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,8dbfdced-ad2f-40c0-9653-d266156151b6,Напиток Fanta апельсин 0.5л,530.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,7d7fe9e2-45c6-4662-ae9e-c96f30727413,"Лимонад Borjomi мандарин 0,5 ст/б",1225.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,73089e71-85a5-4d07-8658-6cc2705766d3,Напиток Натахтари груша 0.5л ст/б,805.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,e51b8799-21db-4072-a5e4-986772dd8ebc,Лимонад Holiday 1л,705.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,1e6945dc-1eae-4e51-9b92-ba71e2d9d067,Лимонад Holiday Тархун 1л,705.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,48e2e5cf-218e-4c7a-a830-83d327a91ba6,"Напиток Натахтари лимон/лайм 0,5л ст/б",805.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,58d1cfcc-47da-49eb-ae3e-a12903109e68,"Лимонад Borjomi тархун 0,5л ст/б",1225.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,11da77ff-eb0f-4e9c-8d9d-50e488805f90,Напиток Визит Тархун 1.5л,745.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,ced43b34-f9ed-47e7-88f2-59dd95e907b7,Лимонад Златояр Мохито 1л пэт,590.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,9d04c62b-483d-4c2c-954b-0a15c4a40a3d,"Лимонад Riks Тархун 0,5л ст/б",565.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,e244e147-d49b-4704-a7cb-716976c2ce31,Лимонад Holiday 2.5л,1125.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,0026e709-68e1-4dcf-8004-9ba4fe12cb45,"Напиток Натахтари Фейхоа 0,5л",750.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,369517a2-e0a4-4af4-86f4-a5e90a262962,Лимонад Holiday гранат 1л,705.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,c1b8aaa4-4e96-4820-9c8d-c8857d03909d,Лимонад Златояр буратино 1л,610.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,6f338869-8742-4ffe-b164-40d0c1dbcde6,Напиток Визит Байкал 1.5л,645.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,24e3780e-58ae-4c9a-9083-85dd00e9d77b,Лимонад Holiday Дюшес 1.5л,915.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,9d9c1359-613d-400d-8699-ab0bef0281d1,Лимонад Златояр тархун 1л пэт,610.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,0e58a414-7f5f-4ce2-9c23-be3b83e66b51,Напиток Mirinda 1л,785.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,321a1aab-b7bf-47f6-90b4-af2c7ca680d7,Напиток Zigi-Zagi мохито клубника 450мл,520.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,526a8f1b-0ccb-4584-8bc8-29e92be340b5,"Лимонад Holiday 0,5л",530.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,785dccdf-2a66-4c1d-97ad-64a2ebcbac08,"Напиток Натахтари Крем-Сливки 0,5л",805.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,159d83da-2ede-46f8-ab15-b4d166706762,Напиток Fanta 0.25л ж/б,370.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,f2c94fac-a06a-4d91-be06-0690289feeca,Напиток Zigi-Zagi мохито лайм 450мл ж/б,510.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,020c6502-2e20-4d09-9d99-ed10a1837487,Напиток Zigi-Zagi манго 450мл ж/б,520.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,e8814f33-5126-4608-b883-1b09f789ce83,Напиток Zigi-Zagi мохито груша 450мл ж/б,520.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,ad04f8ab-485b-444a-a840-dcc7df694f14,"Напиток Ascania Вишня 0,5л ст/б",625.0,Газированные Напитки,False,False
+2026-12-29,MaxMarket,d51d3bd1-9d85-4789-831b-3d29f42578e9,*Вода Сарыагаш Алекс с/г 1.5л,475.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,71523c09-1000-4541-8f01-d33bb9633527,Чай Lipton Малина 1л пэт,765.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,13e6a4a3-d5a2-4a1b-b638-c53d45b2befe,Чай MaxiЧай Клубника 2л,1025.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,57cc44d4-eccd-4fd3-bf88-f2d7f9defe38,Чай Fuse Tea чер. лес.ягоды 1л,710.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,24eda1b6-2d2e-4bc2-a1b9-2fbd8987e1e8,Чай Lipton Персик 1л пэт,765.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,c4367353-faac-49ca-83cb-a5d5d8e11f87,Сок Piko Pulpy апельс./мяк. 0.5л,675.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,569673c0-20b9-4736-8271-a92e0e79a6e8,MaxiЧай грейпфрут 0.5л,470.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,48b2c86d-b623-4179-a1bc-9bbfad7dab25,"Чай Fuse Tea ягодный 1,5л",775.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,6fcd656d-704b-4941-8b4a-e373c0f1aefe,Чай Tassay зеленый Ананас/Маракуйя 1л,645.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,d6266a32-bc5d-4839-ad98-7276689f7b7a,"Кофе Noir cold brew гранат 0,5",2530.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,8a791d71-b268-41ca-a3f9-93d506494d68,Напиток Garden гранат 1.2л,720.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,1b904859-064c-4154-b0d2-622f9bc82b81,Чай Fuse Tea чер. лес.ягода 0.5л,475.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,3e57911f-8124-4928-b871-93a37184d147,Чай Tassay Лесные ягоды 1л,645.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,21e08523-f6b0-4ab2-936d-805c7e011de7,Чай FuseTea манго/ананас 0.45л ж/б,530.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,a1978747-1a89-4347-86d8-326a3d4c59af,Напиток MaxiЧай клубника 0.450мл ж/б,535.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,aa9f9519-5e97-4ea8-8e22-20faaf83484b,"Напиток Garden груша 1,2л",720.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,f0a55525-69ab-4090-9784-9167fe3fec3c,Чай Piala Ice клубника 1л,680.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,5b711069-763b-4890-9802-6a4a812c434c,"Напиток Garden вишня 1,2л",720.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,27db9628-84df-4a1b-b5fb-d355d7bdf323,*MaxiЧай Лесные ягоды 1.2л,700.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,82bf8480-7b10-411a-94ba-e1f8f677c912,MaxiЧай Лесные ягоды 2л,1095.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,6fe9d2db-32bb-4641-85d9-cf86560eead5,Чай FuseTea арбуз 1 л,710.0,Холодные чаи и кофе,False,False
+2026-12-29,MaxMarket,be072f99-d957-43b8-9027-da6c1310bc9e,*Энергетик Gorilla классик 0.45л ж/б,635.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,c48f1e19-8d5b-4fb2-8af3-4d1f60afaf98,*Энергетик Dizzy Energy 0.33л ст/б,510.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,1ea11dd3-0d6f-4594-bafc-f479a8582c97,*Энергетик Red bull 0.25л,1005.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,62f71f75-b244-407c-8e35-24dc0bb948db,*Энергетик Gorilla манго/кокос 0.45л ж/б,660.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,66bbebf5-9542-4444-8824-a47844190265,*Энергетик Red bull 0.473л,1915.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,7128200d-899d-4664-9999-6cf69b3eeebb,Энергетик Monster Zero Ultra 0.5л ж/б,1005.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,1d7d9881-9f8a-4179-a724-f3f500b9b982,*Энергетик Red bull 0.355л,1445.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,d2c85b90-391c-4eb1-9594-b02aa31c1752,"Энергетик Gorilla Classic 0,25л ж/б",475.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,bbd3cd96-d2f0-42d2-8d97-97491d287efa,Энергетик Red bull red edition 0.25л,1035.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,ace6f37e-1639-4402-9240-c4e2aacaadf4,"Энергетик Monster Пайплайн панч 0,5л ж/б",1020.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,eccd224e-bcdc-481a-82ff-d2bb01ddce79,Энергетик Red bull yellow edition 0.25л,1035.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,fbf0f454-57a1-4171-a49f-966b2d520c48,"Энергетик Monster Mango Loco 0,5л ж/б",1005.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,d8b7f476-0980-4dbd-a33c-e2d375d8278e,Энергетик Tassay Energy Granat 0.45л ж/б,645.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,7cbad4bd-a9c4-4b81-8663-19f8310e713d,Энергетик Monster Energy 0.5л ж/б,1095.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,f92b4ae0-a415-4b16-ba92-818fa718a32a,Энергетик Borjomi яблоко/фейхоа 240мл,890.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,5bcfb44b-59a0-402d-abff-1614e8f50a97,Энергетик Red bull sugar free 0.25л,1035.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,25ab7438-baa3-4987-8589-eb445533a249,Энергетик Flash up Ultra 0.45л ж/б,610.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,ea6b71e4-39d7-49f7-b523-7533b74da9cf,Энергетик Borjomi вишня 240мл,890.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,44051c2d-7338-4349-9f1e-7b09f24de017,"Энергетик Gorilla Ultimate 0,25л ж/б",475.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,bcb6170b-1f87-4492-aedd-2e7898f086db,Энергетик Zet Classik 0.45л ж/б,530.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,785905d1-b336-47a7-a055-9fb90f4d98ae,Энергетик Borjomi оригинал 240мл,890.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,adad8260-f0e4-42cb-832b-18d322b3fce2,"Энергетик Gorilla Mango Coconut 0,25л ж/б",475.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,125c5b62-56f3-4db8-8f17-8304f55a461f,"Энергетик RedBull Summer Blueberry 0,25л",1035.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,869fe282-407b-46be-9d57-46f83efdcb44,Энергетик T.G.R. Force Energy Original,460.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,1c298503-eb2c-4591-b901-4234f5c5796d,Энергетик Gorilla Wild Sakura 0.45л ж/б,705.0,Энeргетические нaпитки,False,False
+2026-12-29,MaxMarket,b96deafa-46d8-43c7-88e0-2412b917c5dc,Сок Gracio ананас тетр/пак 1л,1165.0,Соки,False,False
+2026-12-29,MaxMarket,7b1c452f-43d4-4260-a5e1-caa29caa80cd,"Сок Фруктовый Сад апельсин/мандарин/манго 0,95 л",795.0,Соки,False,False
+2026-12-29,MaxMarket,c9fd3287-60bb-48bc-8b4b-e592f9932e58,Сок Dena мультифрукт 1л,750.0,Соки,False,False
+2026-12-29,MaxMarket,b672cf8b-dc2e-43f4-a11f-1ec7b9e64166,Сок Gracio зеленое яблоко тетр/пак 1л,1165.0,Соки,False,False
+2026-12-29,MaxMarket,964ddd4b-47df-4835-8e2f-f4b89c0acb75,Сок DaDa мультиягоды тетр/пак 1л,965.0,Соки,False,False
+2026-12-29,MaxMarket,12b38ca6-525c-4d1c-afdb-25723d035132,Сок DaDa тропик тетр/пак 1л,995.0,Соки,False,False
+2026-12-29,MaxMarket,98241674813182347,Сок Добрый Деревенские яблочки с мякотью 2л тет/п,1515.0,Соки,False,False
+2026-12-29,MaxMarket,04e9f0f1-5827-4f0e-a77f-e6a590e38d6d,Сок Rich яблоко 1л,1015.0,Соки,False,False
+2026-12-29,MaxMarket,bf60334c-3e5a-4a99-8fd4-b628b6173303,Сок DENA зеленое яблоко 1л,750.0,Соки,False,False
+2026-12-29,MaxMarket,c55bdc70-6de5-477c-8d0b-10171537247c,Сок Rich мультифрукт 1л тет/пак,1175.0,Соки,False,False
+2026-12-29,MaxMarket,9b1c7e8a-03ba-496e-bdae-091c74883ad0,"Сок Фруктовый Сад персик-яблоко 1,9л",1655.0,Соки,False,False
+2026-12-29,MaxMarket,03857cd4-d498-471b-a1bd-c0ea9b68acb5,"Сок Gracio тропик 0,9л",1165.0,Соки,False,False
+2026-12-29,MaxMarket,5a278988-7ba4-4bde-8191-13df6d2d2cfa,Сок Фруктовый Сад яблоко осветлен. нектар 0.95л,855.0,Соки,False,False
+2026-12-29,MaxMarket,7220c43a-89e8-4aca-9c18-889a6638b120,Напиток Riks гранатовый 450мл,550.0,Соки,False,False
+2026-12-29,MaxMarket,53f08d91-9f28-4cd8-983d-8091f24ecb49,"Сок Фруктовый Сад яблоко 1,9л",1655.0,Соки,False,False
+2026-12-29,MaxMarket,ac72e1e8-80c9-47aa-a509-e2fb0aa77b83,Сок Rich апельсин-манго 1л тет/пак,1175.0,Соки,False,False
+2026-12-29,MaxMarket,3ed91990-98a3-488d-a0a0-177843778e1d,Сок DENA персик 1л,750.0,Соки,False,False
+2026-12-29,MaxMarket,831935d5-4809-4349-827d-449d0f0bb165,Сок Gracio томат 1л,1165.0,Соки,False,False
+2026-12-29,MaxMarket,ddb88387-40de-4e05-a5bd-3d01d4bfb03d,Сок Rich гуава/банан/апельсин/яблоко 1л тет/пак,1055.0,Соки,False,False
+2026-12-29,MaxMarket,09fb0aee-b25e-44f5-8ea2-756928654b68,"Сок Фруктовый Сад персик-яблоко 0,95л",855.0,Соки,False,False
+2026-12-29,MaxMarket,4c8b5def-9e6a-4ee9-9939-b9a0cc9bee57,Cок DENA айва/яблоко 1л,750.0,Соки,False,False
+2026-12-29,MaxMarket,8ac8d9f0-d738-4f44-84c3-62bd0739a86a,"Сок Фруктовый Сад Томат 0,95л",855.0,Соки,False,False
+2026-12-29,MaxMarket,69b14d1a-b290-4637-9f00-cb5336e45bd2,Сок Rich персик 1л тет/пак,1015.0,Соки,False,False
+2026-12-29,MaxMarket,d5ebd8a5-8805-4cba-a168-9729560b99a4,Вода АсемАй с/г 1л,450.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,11642671-b844-412a-b330-5bb13e9374a5,*Вода минеральная Borjomi 0.5л ст/бут.,890.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,fc37558b-1faf-4962-a072-88383f1fc489,*Вода Tassay б/г 5л,880.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,37a3655b-1176-458b-8d9a-21555b56282d,"Вода Hydrolife б/г 1,5л",370.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,c43c90aa-f3ef-4798-9bdc-f308e5594e78,Вода Hydrolife б/г 5л,480.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,c13f2a2c-7ad9-4b3b-a6aa-ff0dcd909896,Вода Tassay с/г 1л,530.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,b9084e66-96f9-4f59-b4fa-7f4da57b042f,Вода Hydrolife б/г 10л,715.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,90950e7f-3e6f-4182-96fb-cedcaeaf99e7,Вода Tassay б/г 0.5л,415.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,7d0e31a7-9672-4025-95ab-0405b889aa7f,*Вода минеральная Borjomi 1.25л пэт,1185.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,4a0d5795-980a-4c8c-89c6-3a7ebddc9c4d,Вода Bonaqua б/г 1л,415.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,f6849711-df89-4478-aa2a-2e33b8ea9f28,Вода минеральная Borjomi с/г 0.33л ж/б,570.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,a9073f68-3cef-417e-a205-5fe34cf83584,Вода Tassay с/г 1.5л,645.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,54b7d875-36fa-49f7-9ea1-718ce4435cea,Вода минеральная Borjomi 0.33л ст/бут.,910.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,ea7e5756-1201-4d14-ba0a-d12b2772518e,Вода ASU c/г 1л,450.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,6cc88685-c680-439e-966a-f483fcd21a8c,Вода ASU б/г 0.5л,320.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,213a5f56-7f65-4fc4-9524-4252886e6ba7,Вода Hydrolife б/г 1л,325.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,886aad06-e3b3-49dd-8274-cd12451aabda,Вода минеральная Borjomi 1л пэт,1120.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,00eac331-b7e8-4029-ac7d-231c90a78c45,Вода ASU б/г 8л,1130.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,320b2330-5842-4eda-9c80-10d56dd8f8fe,Вода ASU б/г 5 л,825.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,b95ecd31-7a30-4c3c-b95f-92612f0d198f,Вода Hydrolife с/г 1.5л,370.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,5c3577c9-dcf5-4fbb-8532-30e7f2ba4b1e,Вода минеральная Borjomi 0.5л пэт,640.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,bc604032-0169-4a2c-a593-b7ed35816a68,"Вода ASU лимон б/г 0,5л",355.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,0d0e264c-0256-44d3-94eb-0b6a26a53ded,Вода минеральная Borjomi 0.75л пэт,895.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,9d033217-cc68-461f-95f8-8d64403b2de2,Вода Hydrolife с/г 1л,325.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,0f33434f-e8a4-4740-a714-468522ded44f,Вода ASU с/г 1.5л,530.0,Столовая питьевая,False,False
+2026-12-29,MaxMarket,5fd99acb-3a12-4794-bd10-29e559a64478,Чиабатта JB Классическая 1шт,635.0,Классический,False,False
+2026-12-29,MaxMarket,9d209a30-7822-4e57-a1fe-9372aea57a58,*Хлеб белый (Булка),150.0,Классический,False,False
+2026-12-29,MaxMarket,e738f608-29df-477b-a9a0-5fead2607bd7,Багет JB Альпийский 1шт,555.0,Классический,False,False
+2026-12-29,MaxMarket,93bf96fb-4069-4db5-a6f3-a8fafcc64e9f,Багет JB Модерн 1шт,680.0,Классический,False,False
+2026-12-29,MaxMarket,e590a05d-0c24-46c1-8714-001ef5b654a6,Багет JB Бездрожжевой 1шт,600.0,Классический,False,False
+2026-12-29,MaxMarket,98241674813182350,Набор новогодний Яшкино мешоч. 550г,3550.0,Нaборы,False,False
+2026-12-29,MaxMarket,25de3022-fa9a-414a-9452-eb0683c1b569,Зуб.паста Colgate Тройное Действие 100мл,1160.0,Зубные щетки и аксессуары,False,False
+2026-12-29,MaxMarket,de663a92-8aa1-4677-af3d-b6dd3ff61e7f,Зуб.паста Colgate тройное действие 150мл,1445.0,Зубные щетки и аксессуары,False,False
+2026-12-29,MaxMarket,af619b5f-6e3c-4858-b84e-6473f0fe906a,Дезодорант AXE Ice Chill 150 мл,2020.0,Зубные щетки и аксессуары,False,False
+2026-12-29,MaxMarket,7ffb8d89-a7ae-48ac-9345-09ce9e4479a0,Шампунь Wella глуб. восстанов. 500мл,2490.0,Шампуни,False,False
+2026-12-29,MaxMarket,030e2552-bf5c-4850-9923-ac984874598b,Шампунь Herbal Essense арган.масло 350мл,2565.0,Шампуни,False,False
+2026-12-29,MaxMarket,7a3ba338-437d-463c-b8e2-4a3b27a2a77b,Шампунь Wella Объем надолго 500мл,2450.0,Шампуни,False,False
+2026-12-29,MaxMarket,b1b73ba1-97d0-4b16-bf43-8eb4518eaf63,Шампунь Pantene интенсивное восстановление 3в1 360мл,2615.0,Шампуни,False,False
+2026-12-29,MaxMarket,f3856467-722f-40ef-98ea-25b84ff35c99,Шампунь Clear Men ментол 180мл,1740.0,Шампуни,False,False
+2026-12-29,MaxMarket,569a9018-a089-47ed-ab8d-70accd843439,Краска для волос Garnier Color Naturals солнечный пляж,1870.0,Шампуни,False,False
+2026-12-29,MaxMarket,85dfef26-917b-4735-9236-79c28c31f04c,Краска для волос Garnier 3.23 темный шоколад,1870.0,Шампуни,False,False
+2026-12-29,MaxMarket,3e2be14d-d7d2-419c-8df2-56b893acd8b9,Краска для волос Garnier Color Naturals нат.русый,1870.0,Шампуни,False,False
+2026-12-29,MaxMarket,73425ed2-10b9-4e03-860d-39d023c2c50a,Прокладки Eva ночные 10шт,1130.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,d8f80f5a-7d12-42e8-bdce-6dcf98518cd6,Ежедневки Eva гигиенические 30шт,1130.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,9f93eb6c-d496-4b31-97fc-cc9bfb9fb987,Прокладки Eva дневные 12шт,1130.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,54f6eb2c-be88-4a25-9322-38a5138faf06,Прокл. гигиен. Kotex Ultra ночные 7шт,990.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,e86c9482-3ea2-4874-b7aa-3fb89027c274,Прокладки Kotex Natural супер 7шт,990.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,e64a7df2-78fd-4deb-b1a9-44efaffea1f9,Проклад.гиг. Naturella classic макси 7шт/уп,800.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,f45c9fa6-b94a-472f-b13b-810cc4bfee09,Прокладки Naturella макси 8шт,935.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,bb10b489-80c3-48e2-a134-ed029a4d853d,Прокл. гигиен. Kotex Natural normal 8шт,815.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,a562fee4-1e36-4a2c-aa06-a0060f5ea4cf,Проклад.гиг. Always Ultra Normal Plus 10шт/уп,1065.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,9e92e589-b95c-4c7f-aaf7-349a9103aac6,Прокл. гигиен. Kotex Ultra super 8шт,990.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,b9391a7d-a46d-4db8-8e94-3781c6387259,Прокладки Always Ultra / Day&Night 7шт,1110.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,db042b19-aaae-4b2a-ba20-a7edcc61364b,Прокладки Naturella нормал 10шт,945.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,6199ab4e-ed42-4aa6-9812-497563e7cae4,Ежедневные Прокладки Deo Normal 20шт Kotex,1965.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,041d96c0-b3c7-4a80-b96e-e6749caba9aa,Прокл. гигиен. Kotex Ultra normal 10шт,990.0,Прокладки и тампоны,False,False
+2026-12-29,MaxMarket,c068cda1-0969-43ce-a743-19abf4aa6cd4,Сыр President плав.сливочный 150г пласт.,1435.0,Полутвердый,False,False
+2026-12-29,MaxMarket,88ccf00b-3728-4c7d-b133-9a5212a03c7c,Сыр Ламбер Gourmet 55% 230гр,3595.0,Полутвердый,False,False
+2026-12-29,MaxMarket,1599fa80-a6a6-43b8-a57b-f5581a96dd1f,Сыр President плав.сливочный 140г круг,1390.0,Полутвердый,False,False
+2026-12-29,MaxMarket,704e78bc-532f-42a7-80cc-dd3f9d644043,Сыр плав. Hochland сливочный 50г,405.0,Полутвердый,False,False
+2026-12-29,MaxMarket,18af5abb-ba00-49b6-b038-0e8cadafce77,Сыр плавленый Hochland сливочный 100г,755.0,Полутвердый,False,False
+2026-12-29,MaxMarket,f3d60102-f743-4224-b5c9-475a8cfa7657,Сыр плав. Hochland с грибами 200г,1940.0,Полутвердый,False,False
+2026-12-29,MaxMarket,a727ea68-d469-4c8d-82a0-ef32abeeacef,Сыр плав. Hochland чизбургер 150г,1490.0,Полутвердый,False,False
+2026-12-29,MaxMarket,b85287ab-b908-4d6e-bcf3-52435b5dfeb8,Сыр President плав.сливочный 400г ван.,3405.0,Полутвердый,False,False
+2026-12-29,MaxMarket,f2a4b9f0-50ba-47e0-96c0-1c9c75796f89,Сыр President плав. чизбургер 150г пласт.,1435.0,Полутвердый,False,False
+2026-12-29,MaxMarket,496f477d-6a4c-4d2c-98d8-83dfb62e2df6,Сыр плав. Hochland с ветчиной пластинки150г,1490.0,Полутвердый,False,False
+2026-12-29,MaxMarket,67c4ac84-3aa3-4dea-913d-17790e9607a3,Сыр плавленый Hochland сливочный 400г,3095.0,Полутвердый,False,False
+2026-12-29,MaxMarket,f87293a8-0965-40dc-9791-c42dd96bf263,Сыр President плав. с грибами 200г ван.,1820.0,Полутвердый,False,False
+2026-12-29,MaxMarket,32afd0ca-b21f-46ad-a1d0-ed0f13871b8e,Сыр Ламбер 50% 230г,3395.0,Полутвердый,False,False
+2026-12-29,MaxMarket,507c2fb3-f183-4ecf-ad4f-cd848cad9f17,Сыр Hochland творожный с зеленью 140г,1510.0,Полутвердый,False,False
+2026-12-29,MaxMarket,defde0e6-9d91-4faa-9db8-f5a2581c8362,Сыр President плав.c грибами 150г пласт.,1435.0,Полутвердый,False,False
+2026-12-29,MaxMarket,8ac14241-feb5-42f3-a478-954da0351792,Чечил Beer Life палочки 70г,785.0,"Копченый, сулугуни, чечил",False,False
+2026-12-29,MaxMarket,d8c628f0-8a2c-44a4-885a-3237f1dc4fed,Сыр Айс Сулугуни 45% 250гр,1935.0,"Копченый, сулугуни, чечил",False,False
+2026-12-29,MaxMarket,93ebcc54-45ed-4471-a6e0-d232b7b19673,Чечил Супер Адыгейский косичка шт,1480.0,"Копченый, сулугуни, чечил",False,False
+2026-12-29,MaxMarket,d7a34933-8c0b-488c-be16-86b691804efa,Чечил Супер белый бочонок шт,1240.0,"Копченый, сулугуни, чечил",False,False
+2026-12-29,MaxMarket,d9569c26-ea4c-4a0a-b5cd-9fab852b4dd1,Чечил Супер копченая косичка шт,1380.0,"Копченый, сулугуни, чечил",False,False
+2026-12-29,MaxMarket,2f052918-174f-418a-982c-3baebc44b2ee,Чечил Супер белая косичка шт,1380.0,"Копченый, сулугуни, чечил",False,False
+2026-12-29,MaxMarket,dceb8613-6320-48ae-ba3e-d7d50ab0d5b8,Сметана Food Мaster 15% 200г,685.0,Сметана,False,False
+2026-12-29,MaxMarket,5e7207d2-e67e-49a2-9323-52055ef9190f,Сметана President 20% 200г,745.0,Сметана,False,False
+2026-12-29,MaxMarket,ca707b6d-b68f-408e-93a5-e9413076d8a8,Сметана Простоквашино 15% 180г,855.0,Сметана,False,False
+2026-12-29,MaxMarket,aeeb83bc-4fa7-4be2-8116-94674d261571,Сметана President 20% 400г,1265.0,Сметана,False,False
+2026-12-29,MaxMarket,5b8a5191-2f07-4b3b-b21d-a38da1c668b4,Сметана Food Мaster 15% 400г,1120.0,Сметана,False,False
+2026-12-29,MaxMarket,e1ddb137-511a-45c2-b779-7e416a6a1202,Сметана Айс 15% 200гр,630.0,Сметана,False,False
+2026-12-29,MaxMarket,9082619a-1972-438d-9102-778aee38caf9,Сметана Простоквашино 20% 180г,910.0,Сметана,False,False
+2026-12-29,MaxMarket,2aaa2c3d-6009-4362-b188-873da04920e3,Сметана Айс 20% 200гр,675.0,Сметана,False,False
+2026-12-29,MaxMarket,d3ce9ff6-9b3a-448d-b03e-7ba2bcf37331,Сметана Айс 15% 400гр,920.0,Сметана,False,False
+2026-12-29,MaxMarket,dd56823f-1cf5-431a-a187-d76f47972d79,*Йогурт Food Master Био-С ваниль 1л,990.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,c08c70ef-312b-4909-bd4b-3fbd627c9a16,"*Йогурт питьевой Био-С ФМ клубника 0,9л",1005.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,a33308c6-abac-4db3-82c7-8ec905cec71f,Кефир Food Master 2.5% 1л,765.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,1cca2fc8-58e1-4a32-a2a3-49e9cb3678de,Йогурт Био-С пит.ваниль 0.5л,640.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,f474a0d5-c6d9-40f7-82f7-10236032afa1,Кефир Food Master 1% 1л,765.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,1012e9c9-7125-475b-9a66-6e3af2e24f5d,Кефир Борте 2.5% 1л,760.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,03b0985c-a790-447b-8c30-46a7035561be,Йогурт пит.Живой клубника 450г,610.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,ff1177df-8d34-4eb2-b37e-bdc2b318c549,Кефир Food master 2.5% 0.5л,450.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,8baaacb6-e715-4079-907a-c5a4cbad9b29,Йогурт пит. Активиа чернослив 670мл,1470.0,Йогурт питьевой,False,False
+2026-12-29,MaxMarket,081a7612-9b7c-413e-bb13-bd6404c782e9,Йогурт Даниссимо с шок.шариками 105гр,750.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,3a016268-126e-471f-8a03-d0c0f77784a3,Йогурт Food Master живой Вишня 110 гр,325.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,306817bf-87ba-445d-9ec1-e0d8c3aeb128,Сырок Чудо шоколад 40г,545.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,61edf483-8325-4375-8890-080df0b02007,Сырок Мишка на полюсе ваниль 45г,530.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,fbe4b833-40d8-49a9-82f0-9ea4cd16218f,"Йогурт Эрмигурт ананас дыня 3,2% 100гр",320.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,2cb46249-9944-4f27-978f-19679c36a970,Йогурт Food Master Живой клубника 110г,325.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,2a0d2c8a-f19c-4670-bf00-676961863b76,"Йогурт греческий FM натуральный 8,4% 130г",505.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,4d6fcd9e-96f1-4c8c-9381-3eeb9600ed79,Йогурт Food Master греческий 300гр,910.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,4fe37754-cf42-4bb2-be52-6ca94661f97c,Сырок Мишка на полюсе какао 45г,530.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,1a2f2909-3416-46a3-9680-488b28ca17ad,Сырок Мишка на полюсе сгущенка 45г,530.0,Йогурт густой,False,False
+2026-12-29,MaxMarket,9acde5b3-7675-487b-8c30-ada6b7e9b629,*Колбаса Нарлен Президентская мал-я в/с шт,2095.0,Колбасы,False,False
+2026-12-29,MaxMarket,d836666c-ed20-40db-87a0-f2e91ddd1fc1,*Колбаса Нарлен Краковская 1/с шт,1835.0,Колбасы,False,False
+2026-12-29,MaxMarket,ca521295-0ede-40b0-9713-151861d64490,Колбаса вар. Папа может экстра 0.4кг,1595.0,Колбасы,False,False
+2026-12-29,MaxMarket,2468b6bd-770d-4973-a7e8-59cb6ae09530,"Нарезка Черкизово салями Астория 0,085гр",1055.0,Колбасы,False,False
+2026-12-29,MaxMarket,041d9622-3aa9-4b80-9d43-8cf0c222299f,Нарезка Микоян Салями Милано 100гр,1035.0,Колбасы,False,False
+2026-12-29,MaxMarket,3348cf4a-c166-49ac-bf9a-1ab8f7d2b284,Нарезка Черкизово салями Фламенко 100гр,1580.0,Колбасы,False,False
+2026-12-29,MaxMarket,69700606-72ef-487a-8867-7844e45f5c26,Сервелат Микоян коньячный 0.35кг,1990.0,Колбасы,False,False
+2026-12-29,MaxMarket,eb4a3009-bdc5-4d67-bb83-f41f2edd045f,Колбаса Черкизово богородская шт.,2325.0,Колбасы,False,False
+2026-12-29,MaxMarket,1c80c805-a7d6-461e-ac5d-6924769ed967,Подушка Нарлен из курицы 550гр,2405.0,Колбасы,False,False
+2026-12-29,MaxMarket,ab281fc0-229b-4995-8273-75e20962e353,Куриный рулет Нарлен по-домашнему 400гр,1820.0,Колбасы,False,False
+2026-12-29,MaxMarket,6e817d99-2184-4656-9288-8f6f07ed7fd7,Колбаса Черкизово Московская 500гр,4340.0,Колбасы,False,False
+2026-12-29,MaxMarket,94bc5ce3-c3cf-49af-bee8-1ecd87505522,Колбаса вар. Папа может говяжья 0.4кг,1660.0,Колбасы,False,False
+2026-12-29,MaxMarket,56428174-f9dc-46af-9c5e-3993eb85784a,Колбаса Микоян кремлевская с/к шт.,2975.0,Колбасы,False,False
+2026-12-29,MaxMarket,0722ecf0-8410-42c6-9895-9194af43774d,"Колбаса Черкизово бородинская с/к 0,3 шт.",2345.0,Колбасы,False,False
+2026-12-29,MaxMarket,2a4d54a9-1d01-4024-a5a4-199c36bb29b5,Колбаса Папа может варенка филейная 0.5кг,1980.0,Колбасы,False,False
+2026-12-29,MaxMarket,21de7768-2c51-47c4-8ce0-ec0102a795a8,Сервелат Черкизово Сервелетти с/к 250гр,2775.0,Колбасы,False,False
+2026-12-29,MaxMarket,8080f7d8-9973-430e-ab32-4db0b7d5ebfa,Сервелат Микоян Московский 0.35кг,2215.0,Колбасы,False,False
+2026-12-29,MaxMarket,f12fc905-3782-4d8f-ba2f-220ad13e876e,Сервелат Таллинский Микоян 0.35кг,2215.0,Колбасы,False,False
+2026-12-29,MaxMarket,b4823fc3-2409-49de-bf1a-016542bad056,Куриный рулет Нарлен 400гр,1755.0,Колбасы,False,False
+2026-12-29,MaxMarket,9d9a66ea-05e1-4de3-89de-0b7711ec942f,"Сервелат Папа может копчен.на буке срез 0,35",2245.0,Колбасы,False,False
+2026-12-29,MaxMarket,98241674813182319,Деликатес Нарлен Нежный из курицы 700гр,3065.0,Колбасы,False,False
+2026-12-29,MaxMarket,ef408fea-9951-4b9c-a319-dbf57d6b824b,Сервелат Нарлен Президенсткий из конины 600гр,3775.0,Колбасы,False,False
+2026-12-29,MaxMarket,e33a24e7-181f-457e-9993-6ad506bd194d,Нарезка Микоян Прошутто Итальяно 100гр,1240.0,Колбасы,False,False
+2026-12-29,MaxMarket,826999e9-ce2f-4e3f-b121-d8dd3015e9ec,"Сервелат Папа может финский срез в/у 0,35",1970.0,Колбасы,False,False
+2026-12-29,MaxMarket,3701f83b-04d2-47ba-b47a-a595d8c61c9e,Колбаса Папа может Экстра с/к 250гр,2330.0,Колбасы,False,False
+2026-12-29,MaxMarket,d7b3cc69-50af-400c-81a9-d69dccba4086,Сервелат Микоян миндальный 0.35кг,1935.0,Колбасы,False,False
+2026-12-29,MaxMarket,9c1fbd3b-4d18-43b0-ba97-964d782213e8,"Колбаса Микоян рубленая 0,35кг",2250.0,Колбасы,False,False
+2026-12-29,MaxMarket,98241674813182332,Шоколад BabyFox молочный 90гр,840.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,e1ef2f8f-466b-465b-b3ee-afa02392df10,Шоколад Alpen Gold молочный с фундуком 85г,790.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,e47b4d0f-19d5-4c36-a914-9fda3565e7cf,Шок. яйцо Kinder сюрприз пираты/монстры 20г,850.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,60763b66-d41a-4e05-8ea1-51bf1ba39866,Шоколад O'zera Milk&Extra с цел. фундуком 90гр,895.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,2b4c8cf7-654d-4fd7-b65f-b8e2e2987dcf,Шоколад Milka молочный с соленым крекером Tuc 87г,1140.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,9f84145e-e43c-4bdb-85af-3be96f6657e5,Шоколад Milka молочный с печеньем Lu 87г,1140.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,d54aa335-0f63-44c7-97a0-c5561562078e,Шоколад Ulker Dubai 93гр,2155.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,a179da5e-46f2-4e71-bab3-8e13582cc694,Шоколад Ritter Sport Лесной орех 100гр,1935.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,1c4f7064-b357-4b3a-9896-87a1e3cff675,Шоколад Milka цельный лесной орех 90г,1035.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,be83eacf-8f1f-4343-b17a-926224411c38,Конфеты Raffaello 150г,2940.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,067e415f-3d87-4429-8173-a9413ef255f9,Шоколад Milka молоч. цельный миндаль 85г,1035.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,4acbf9a9-0a30-4187-ae2c-f106ce354314,Шоколад Победа темный б/сахара 57% 100гр,1800.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,4996f513-01fc-487d-a85c-0100a8334f03,Шоколад Milka с печеньем Oreo 92г,1140.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,bbebbfe2-fa08-426e-8ee8-224e976df4d6,Паста Milka ореховая 350гр,3040.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,208aaca0-13d5-4838-8601-f0bea9e123d8,Сыр плавленый Hochland грибы 140гр круг.,1465.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,735eb315-781a-4a4f-9f0d-3bf55d949994,Ореховая паста Nutella 630г ст/б,6010.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,bc7950ff-a7bd-471c-a6c0-d7fe1e60641b,Шоколад Alpen Gold молочный 90 гр,790.0,Шоколад плиточный,False,False
+2026-12-29,MaxMarket,7e6da860-2e0e-425f-a554-69d5f9301765,Сухари Flint сметана/зелень 100г,470.0,Чипсы,False,False
+2026-12-29,MaxMarket,7007da2f-676a-431e-a9bb-f1c80dcfcd83,Чипсы Doritos Острый перец 130г,1240.0,Чипсы,False,False
+2026-12-29,MaxMarket,f03ab72b-34f9-4f84-8c71-73ef40aba916,Сухари Flint сыр 100г,470.0,Чипсы,False,False
+2026-12-29,MaxMarket,3b50ae35-813a-46d7-956e-313a70b314c3,Сухари Flint шашлык 100г,470.0,Чипсы,False,False
+2026-12-29,MaxMarket,9d4ad87d-d5bb-4c87-a66f-1bcfeb0b147d,Чипсы Lays STAX аром.ребрышки барбекю 140 г,2560.0,Чипсы,False,False
+2026-12-29,MaxMarket,27d9255f-247f-414a-9294-1ca24c99ee1e,Чипсы Lays STAX сметана/лук 140 гр,2560.0,Чипсы,False,False
+2026-12-29,MaxMarket,9155e571-2be6-435a-bc3f-0c3cb46ef54a,Чипсы Doritos перец зеленый острый 70г,850.0,Чипсы,False,False
+2026-12-29,MaxMarket,7bb7fa67-fe82-41b6-8f9b-aeb2a55a29da,Сухари Flint сыр 190г,790.0,Чипсы,False,False
+2026-12-29,MaxMarket,c3ab1d88-3d15-49d1-b15f-a601edf236fc,Чипсы Doritos Перец зеленый 130г,1240.0,Чипсы,False,False
+2026-12-29,MaxMarket,ae454180-4414-4b64-bef2-d28e3e5e3db1,Чипсы Fan жареная креветка 250г,1095.0,Чипсы,False,False
+2026-12-29,MaxMarket,2d9f3824-2b74-42c8-b0d4-00c7ad5e695b,Крекер Tuc сыр 100г,600.0,Чипсы,False,False
+2026-12-29,MaxMarket,83f4eb77-be14-4933-b4ed-23a41d182526,Чипсы Lay's Краб 225г,1735.0,Чипсы,False,False
+2026-12-29,MaxMarket,3584300a-be9f-4837-85e3-cc12d338f942,Чипсы Lay's сметана/зелень 225г,1735.0,Чипсы,False,False
+2026-12-29,MaxMarket,8acb2bf2-d749-42b3-870c-25c043504f91,Чипсы Fan шашлык 250г,1095.0,Чипсы,False,False
+2026-12-29,MaxMarket,bc3437be-5dcf-45c9-9b23-99911175c84d,Тараллини Nina Faria классические 180гр,490.0,"Сушки, баранки, сухари",False,False
+2026-12-29,MaxMarket,1786b8c2-94c3-40e6-bec3-0cb4a0986238,Тараллини Nina Farina томат и травы 180 г,450.0,"Сушки, баранки, сухари",False,False
+2026-12-29,MaxMarket,696d2794-dd75-4a0a-9283-adcb864bdcb9,Тараллини Nina Faria с чесноком 180гр,490.0,"Сушки, баранки, сухари",False,False
+2026-12-29,MaxMarket,2df18229-7e55-4bc7-aba7-b3c92b2ca8c1,Сухари Fine Bakery ванильные 350гр,1490.0,"Сушки, баранки, сухари",False,False
+2026-12-29,MaxMarket,34aa129e-f75f-47a9-a71e-6a6a5be7fb39,Сухари Fine Bakery с изюмом 200г,940.0,"Сушки, баранки, сухари",False,False
+2026-12-29,MaxMarket,7e9fc499-83eb-4e7f-b5d2-e49608769b40,Сухари Fine Bakery молочные 350гр,1490.0,"Сушки, баранки, сухари",False,False
+2026-12-29,MaxMarket,afee4c52-6a98-40e2-bbc2-1c4959abb884,Сухари Fine Bakery ванильные 200г,940.0,"Сушки, баранки, сухари",False,False
+2026-12-29,MaxMarket,4e9870c3-fa51-45ec-8463-ee86194f3bf7,Вафли Яшкино мягкие со сгущенкой 120гр,460.0,Пряники,False,False
+2026-12-29,MaxMarket,87b99b69-442a-4df9-96a0-594c5ffa286d,"Батончик Snickers 50,5г",475.0,Пряники,False,False
+2026-12-29,MaxMarket,c7b02d7b-c6ec-4d0e-b030-6cf5e34f3347,Шоколад O`zera молочный 45г,440.0,Пряники,False,False
+2026-12-29,MaxMarket,2aed5fe0-cf0c-4b3c-9261-25edfb5eb440,Печенье Сайрам Нан медовое 400г,850.0,Пряники,False,False
+2026-12-29,MaxMarket,75cc51e3-2cad-4481-9ff7-9aab436db632,Печенье Сайрам Нан Овсяное,920.0,Пряники,False,False
+2026-12-29,MaxMarket,ce2f058a-3ac1-440b-a554-e11c0e8aba8e,Печенье Рахат Яблочко 350гр,705.0,Пряники,False,False
+2026-12-29,MaxMarket,e3f19a17-6c92-4e68-ae16-614c2917cb5b,Печенье Яшкино сдобное Американское 200г,640.0,Пряники,False,False
+2026-12-29,MaxMarket,a0a9c166-fd75-4a7d-bb14-84716054f05f,Вафли Яшкино шоколадные 200г,560.0,Пряники,False,False
+2026-12-29,MaxMarket,94d5be72-90fe-49b5-976f-e97842c31ea8,Батончик Twix Xtra 82г,705.0,Пряники,False,False
+2026-12-29,MaxMarket,96aca23d-6dd1-451a-ae1f-e109324d741a,Драже Крекер Рыбка в мол.шок.глазури 500гр,2635.0,Пряники,False,False
+2026-12-29,MaxMarket,cfec33d4-fdfc-483a-88bb-426f7d63e38b,Коржик Сайрам Нан 600гр,830.0,Пряники,False,False
+2026-12-29,MaxMarket,b465d78d-6add-454c-85b8-95091681ed8d,Мини-пряник Яшкино с малиновой начинкой 300гр,705.0,Пряники,False,False
+2026-12-29,MaxMarket,77c209bf-4c4a-4370-898a-9f7d121b25bd,Печенье Рахат Яблочко 500г,935.0,Пряники,False,False
+2026-12-29,MaxMarket,737e570c-642b-4884-ad98-c38d5ec969e7,Батончик Bounty Trio 82.5г,765.0,Пряники,False,False
+2026-12-29,MaxMarket,15c32417-a75c-461b-8351-ba54d3cb8591,Рулет Яшкино шоколадный 200г,625.0,Пряники,False,False
+2026-12-29,MaxMarket,c4cf81b1-94bf-4a47-8acf-4e6a8fb3f60f,Мини-круассаны Яшкино сливоч.крем 180гр,800.0,Пряники,False,False
+2026-12-29,MaxMarket,61cc7cbf-31d8-41ea-b61b-0fd647af0684,Рулет Яшкино какао глазир. 200г,635.0,Пряники,False,False
+2026-12-29,MaxMarket,29b7df4b-5295-4171-92a7-ebf8e78e6b2f,Печенье Яшкино сдобное апельсин 137гр,480.0,Пряники,False,False
+2026-12-29,MaxMarket,22ebca70-ec3c-480b-b0e1-ba4f94fea989,Печенье Oreo Strawberry Cheesecake 95гр,640.0,Пряники,False,False
+2026-12-29,MaxMarket,fa68b2a3-e907-439d-9ae2-d815d1773c5a,Батончик вафельный Nutella 22г,430.0,Пряники,False,False
+2026-12-29,MaxMarket,6aea4649-619a-4906-905d-f7d0516797ca,Батончик Twix 55г,475.0,Пряники,False,False
+2026-12-29,MaxMarket,d42f5de9-a1ee-4172-a904-6e64634ec9f6,Конфеты Merci ассорти 250г,2640.0,Пряники,False,False
+2026-12-29,MaxMarket,a5b8c96d-ef0c-443c-aef7-138848b266da,Мини-круассаны Яшкино клубника 180г,800.0,Пряники,False,False
+2026-12-29,MaxMarket,531300dc-d276-4aac-8443-94a733e9e770,Вафли Яшкино мягкие вишня 120г,460.0,Пряники,False,False
+2026-12-29,MaxMarket,1a694ba0-a34d-43e2-b2e4-191ba95083c5,Рулет Яшкино клубника/сливки 200г,630.0,Пряники,False,False
+2026-12-29,MaxMarket,1081ab63-7844-420a-8329-b2fff6d32189,Шоколад Alpen Gold черника йогурт 85г,790.0,Пряники,False,False
+2026-12-29,MaxMarket,30e74b3c-4604-42ef-8887-fdec1ed4a908,Шоколад Alpen Gold арахис/кукуруз. хлопья 85г,920.0,Пряники,False,False
+2026-12-29,MaxMarket,385af84c-4748-481f-8186-7bce39064a33,Кекс Сайрам Нан день и ночь 440г,890.0,Пряники,False,False
+2026-12-29,MaxMarket,5c1cf0ab-24cd-4e5f-9386-eece79a3d346,Пряники Яшкино с вареной сгущенкой 350гр,900.0,Пряники,False,False
+2026-12-29,MaxMarket,2ce4049a-fb8f-4118-8322-12e51c613aa5,Шоколад Alpen Gold клубника/йогурт 85г,790.0,Пряники,False,False
+2026-12-29,MaxMarket,0cb017f1-11d2-4d68-9d79-dffc7e957f45,Шоколад Alpen Gold фундук и изюм 85г,790.0,Пряники,False,False
+2026-12-29,MaxMarket,038d715a-a04a-4d00-b2c4-561f3afdbe71,Пряники Сайрам Нан с маком,690.0,Пряники,False,False
+2026-12-29,MaxMarket,0604d968-c603-4bdc-bad2-c2e329df5bdd,Пряники Яшкино с вишневой начинкой 350гр,900.0,Пряники,False,False
+2026-12-29,MaxMarket,2018d7d7-3cfe-4cf6-8d18-1da74a64758c,Рулет Яшкино вишневый 200гр,625.0,Пряники,False,False
+2026-12-29,MaxMarket,eab0a413-613e-4416-87e8-db622404e8ed,Вафли Яшкино глазированные 200г,735.0,Пряники,False,False
+2026-12-29,MaxMarket,77b8cfde-a4eb-4f06-b834-14799960ee8b,Рулет Яшкино вареная сгущенка 200гр,625.0,Пряники,False,False
+2026-12-29,MaxMarket,73c127c3-8a81-41c4-ba7a-0078f0a0299a,Печенье Albeni Round 8шт,2635.0,Пряники,False,False
+2026-12-29,MaxMarket,57790e00-630e-44a7-91e6-26e69d178a21,Пряники Яшкино классические 350г,665.0,Пряники,False,False
+2026-12-29,MaxMarket,3909c748-3ee4-4d33-a4b4-abd20f0a415f,Шоколад Alpen Gold миндаль/кокос 80гр,920.0,Пряники,False,False
+2026-12-29,MaxMarket,b35acace-ca82-4135-8c3c-959e2bd6e185,Кекс Сайрам Нан с клубникой,860.0,Пряники,False,False
+2026-12-29,MaxMarket,f51251e1-d021-4fef-8e9f-35af8562d80c,Конфеты Merci ассорти 400гр,8655.0,Пряники,False,False
+2026-12-29,MaxMarket,d1f3a321-3b89-4703-9b05-ec9b2510afd7,Пряники Яшкино шоколадные 350гр,835.0,Пряники,False,False
+2026-12-29,MaxMarket,c28c2695-269c-43c5-b0da-c5471dc6655d,Кекс Сайрам Нан с кунжутом,890.0,Пряники,False,False
+2026-12-29,MaxMarket,f07d92c6-57bd-40eb-9ac7-234252053046,Печенье Choco-pie 180г,910.0,Пряники,False,False
+2026-12-29,MaxMarket,78c4f75f-e69a-47ca-a148-ed9c6f0618e8,Кекс Сайрам нан с творогом,860.0,Пряники,False,False
+2026-12-29,MaxMarket,b232aee1-1d37-41ab-b3cd-f30f0e4332ea,Драже Skittles фруктовый 70г,705.0,Пряники,False,False
+2026-12-29,MaxMarket,1646ce08-a178-42c0-99c1-e2a9157da705,Мини-пряники Яшкино с вареной сгущенкой 300гр,680.0,Пряники,False,False
+2026-12-29,MaxMarket,64e72adc-e7e9-408e-a56c-3afabeea8bc4,Пряники Яшкино мятные 350гр,635.0,Пряники,False,False
+2026-12-29,MaxMarket,53e399f8-872e-4c05-9786-044b82ac7bcc,Шоколад Max Fan фруктово-ягодный 150г,1395.0,Пряники,False,False
+2026-12-29,MaxMarket,61de77e0-f8e3-41fa-b318-0fa17da4b653,Шоколад Alpen Gold Max Fan тропик 150 гр,2030.0,Пряники,False,False
+2026-12-29,MaxMarket,cc804716-aa8f-4c70-8acf-6024a75da019,Батончик Nut and Go кешью/клубника 36гр,295.0,Пряники,False,False
+2026-12-29,MaxMarket,2dd55815-ea37-4d7a-93be-0315ea6e3699,Батончик Nut&Go миндаль/кокос 36г,290.0,Пряники,False,False
+2026-12-29,MaxMarket,b06ecd24-b5b6-49ec-8c73-3678bb63c154,Печенье Супер Контик 50гр,305.0,Печенье и пряники,False,False
+2026-12-29,MaxMarket,70e313f6-a934-4356-a6c6-c1d055e84aa5,Орешки Provkus с грецким орехом 230гр,1450.0,Печенье и пряники,False,False
+2026-12-29,MaxMarket,feca5780-6055-4241-bb89-403a6c7689b5,Трубочки со сгущенкой Provkus 230гр,1660.0,Печенье и пряники,False,False
+2026-12-29,MaxMarket,4ef9f935-c239-4f64-b0c9-96675be9da83,Печенье Яшкино кунжутное 180г,690.0,Печенье и пряники,False,False
+2026-12-29,MaxMarket,7c4b06ae-79bb-490a-b7f4-ae8e8f2b891c,Круассан 7Days ваниль 65гр,320.0,Круассаны,False,False
+2026-12-29,MaxMarket,39e7c08c-25a4-454d-8d0e-3be97891f5d5,Круассан 7Days с какао 65гр,320.0,Круассаны,False,False
+2026-12-29,MaxMarket,22a206f7-aed6-419e-bd58-ad4b6b6ce143,Пирожное Milka шоколад 27гр,705.0,"Пирожные, торты",False,False
+2026-12-29,MaxMarket,7c9e3399-a8f5-4619-bc9a-a69b7ed68c9a,Муравейник Provkus 280 гр,1815.0,"Пирожные, торты",False,False
+2026-12-29,MaxMarket,a3f8b4a0-6420-49fa-a3f4-90cd2598b4ff,Морковь,400.0,Фрукты,False,False
+2026-12-29,MaxMarket,2345e586-0e51-499c-ba11-372743ba09c2,Помидоры тепличные,1660.0,Фрукты,False,False
+2026-12-29,MaxMarket,8b226f43-d253-46be-b2a6-253030b9478b,Лук репчатый,255.0,Фрукты,False,False
+2026-12-29,MaxMarket,a5caca52-1808-4bc8-a9b2-0c710d3fcb30,Огурцы,2280.0,Фрукты,False,False
+2026-12-29,MaxMarket,dd0c52e4-c4f5-4ddc-9c52-41d756b79ba6,Яблоки красные,780.0,Фрукты,False,False
+2026-12-29,MaxMarket,653f12d5-9212-419c-8cc3-f582ad33ab39,Гранат,1405.0,Фрукты,False,False
+2026-12-29,MaxMarket,a7bc7942-71d2-41eb-bbba-8ac85abf128c,Яблоки зеленые,780.0,Фрукты,False,False
+2026-12-29,MaxMarket,98241674813182323,Апельсин,1575.0,Фрукты,False,False
+2026-12-29,MaxMarket,ebf5e6f6-c323-4671-b9ed-eacc84bb58c6,Ананас большой шт.,1800.0,Фрукты,False,False
+2026-12-29,MaxMarket,3f70be7e-508c-4dab-a8be-e478ad4dce0f,Баклажаны,530.0,"Перец, баклажаны, кабачки",False,False
+2026-12-29,MaxMarket,fe1daad9-a0a6-4095-b2b9-281c208d298d,Пюре Агуша груша 90г,565.0,Смеси,False,False
+2026-12-29,MaxMarket,8f6b8d0a-0137-4466-b1c0-ae1952d3bb44,Сок Агуша груша 0.2л,450.0,Смеси,False,False
+2026-12-29,MaxMarket,0e6a9e7e-6c42-4b79-9cf1-cf297a58b7ff,Вода и сок Агуша садовые ягоды 0.3л,675.0,Смеси,False,False
+2026-12-29,MaxMarket,d331fa48-aa6b-4baf-91da-a63670e253f0,Пюре Агуша яблоко/банан/клубника/киви 90г,555.0,Смеси,False,False
+2026-12-29,MaxMarket,cafe2b43-03b3-41c4-b079-92d564ebc097,Вода детская Агуша 0.33л,440.0,Смеси,False,False
+2026-12-29,MaxMarket,98e6ebed-bfce-4290-b197-f3b63197e75b,Пюре Агуша яблоко/груша/банан/манго 90г,565.0,Смеси,False,False
+2026-12-29,MaxMarket,8edd694e-b95a-46b3-8ec7-5b6a9f3a586e,Пюре Агуша яблоко/ежевика/малина 90г,555.0,Смеси,False,False
+2026-12-29,MaxMarket,63268dec-0138-48a5-b946-2abf76ee036d,Пюре Агуша мультифрукт 90г,555.0,Смеси,False,False
+2026-12-29,MaxMarket,62bc6b5f-e8b3-468d-9eec-a6b0cd274eb1,Хлебцы Агуша груша 30г,590.0,Смеси,False,False
+2026-12-29,MaxMarket,2180f2c7-f28c-430d-a495-4ecdbbd052f2,Вода и сок Агуша яблоко/виноград 0.3л,675.0,Смеси,False,False
+2026-12-29,MaxMarket,8ae9cd7b-f5e8-4229-8cf9-1a21dfd36aef,Вода и сок Агуша яблоко/вишня 0.3л,720.0,Смеси,False,False
+2026-12-29,MaxMarket,67453b88-113e-4913-bf01-cf0110504754,Сок Агуша яблоко осветленное 0.2л,450.0,Смеси,False,False
+2026-12-29,MaxMarket,6bd17309-0011-410b-919e-a456a1d33d07,Хлебцы Агуша ягодное ассорти 30г,575.0,Смеси,False,False
+2026-12-29,MaxMarket,6c8fa7db-880a-4908-aa20-4d225b95802b,Детское питание Nestle NAN Optipro №3 premium 400г ж/б,7645.0,Смеси,False,False
+2026-12-29,MaxMarket,a09953c9-b602-48ec-8440-d735abc0ebba,Детское питание Nestle NAN Optipro №1 800г ж/б,9675.0,Смеси,False,False
+2026-12-29,MaxMarket,9d96f2b2-00df-4d57-8b2d-850ecdaa493b,Детское питание Nestle NAN Optipro premium №1 400г ж/б,6505.0,Смеси,False,False
+2026-12-29,MaxMarket,2b424b32-8f76-4e9d-ba1e-4e5ce4ac0478,Детское питание Nestle NAN Optipro premium №2 400г ж/б,6505.0,Смеси,False,False
+2026-12-29,MaxMarket,8fce7c3f-1bbc-4d9e-a463-cc6916519f6b,Пюре Агуша яблоко 90г,565.0,Смеси,False,False
+2026-12-29,MaxMarket,77d46ccc-dfc1-4e12-bf67-b22d6cf22c55,Сок Агуша яблоко/персик с мякотью 0.2л,450.0,Смеси,False,False
+2026-12-29,MaxMarket,c9186fb3-1a65-46ec-9b7a-e6b955ad85d4,Детское питание Nestle NAN Optipro №3 800г ж/б,12200.0,Смеси,False,False
+2026-12-29,MaxMarket,e3151ea6-f75f-4c1c-bb00-82db3919d43c,Сок Агуша яблоко с мякотью 0.2л,450.0,Смеси,False,False
+2026-12-29,MaxMarket,04837ce3-875a-4602-9252-feff1b7895ea,Корм Whiskas курица рагу 75гр,305.0,Корм для кошек,False,False
+2026-12-29,MaxMarket,d389ee3f-50af-49bb-b09b-e47e201cf017,Корм Whiskas говядина/ягненок рагу 75г,305.0,Корм для кошек,False,False
+2026-12-29,MaxMarket,d72cd837-0d0a-4977-8eee-d35e044c521f,Корм д/кошек Felix форель 75гр,295.0,Корм для кошек,False,False
+2026-12-29,MaxMarket,275ec50a-f874-4320-b80d-7e48c4f9cb0d,Корм Kitekat сухой курочка аппетит. 350г,995.0,Корм для кошек,False,False
+2026-12-29,MaxMarket,79c620ba-becd-4acc-8002-9d1be5c21463,Корм Kitekat ягненок/соус 85г,275.0,Корм для кошек,False,False
+2026-12-29,MaxMarket,2c03144c-b86a-4daf-b75c-741173b469dc,Корм Kitekat сух. телятина аппетитная 350г,995.0,Корм для кошек,False,False
+2026-12-29,MaxMarket,844da66e-fe2e-420a-8e70-41f5e5b8712c,Корм Kitekat крол.желе 85гр,275.0,Корм для кошек,False,False
+2026-12-29,MaxMarket,a26a1012-d4fc-44de-8013-55bc49ff1bf4,Сосиски Salima из индейки 340гр,840.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,11c1d855-cb6b-4584-b234-a6ca79369ac7,Тесто Хваленое слоеное бездрожжевое 800гр,1265.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,d828606c-fc80-46ef-8afb-35aeaad1620c,Пельмени Деревенские с говядиной дом.,1970.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,00def6a2-b0bd-415f-81e4-cfa55ba0c196,Пельмени Добрые малышки 350гр,1055.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,c7c20a0d-f9ac-4181-92ee-006f54c0099e,Бульмени Tez Tez 500гр,2470.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,20687d8d-2eab-4c08-bb58-aba2ecea49ab,Пельмени Ленгерские семейные 800г,2030.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,5d95e400-0fdf-4a52-8bb4-1d9ae041a089,Пельмени Деревенские с курицей дом.,1685.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,c2b3efa4-bb7d-49d3-9148-0a3f4efc7199,Вареники Деревенские с картофелем дом.,985.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,7ca07582-a508-4f10-996d-aa3b62d1cb96,Пельмени Деревенские говядина/свинина дом.,1900.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,a397590d-e4af-4e04-8e81-cfd01f314bbe,Пельмени Ленгерские Первомайские 800гр руч.л.,2390.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,9a02fc13-ff14-438a-96b7-ce03a548dc3c,Вареники Tez Tez с картофелем 500гр,1565.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,d5bf1023-a7fb-4272-9013-dc3a8b0e8e5f,Пельмени Деревенские со свининой дом.,1755.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,96cee7df-2fd4-4b41-a09a-8834edede594,Пельмени Tez Tez с говядиной 500гр,2510.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,3a0f5daf-02cb-4ea5-a11a-302d18eedc43,Вареники Деревенские картофель/грибы дом.,1225.0,"Пельмени, вареники",False,False
+2026-12-29,MaxMarket,083f7054-b7f3-41b8-bdfb-eb88e949703a,Пельмени Деревенские с кониной дом.,2105.0,"Пельмени, вареники",False,False
