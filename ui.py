@@ -51,6 +51,7 @@ header[data-testid="stHeader"] { background: transparent; }
   padding: 6px 14px; border-radius: 999px; font-size: .85rem; backdrop-filter: blur(6px);
 }
 .hero .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--kz-gold); animation: pulse 1.8s infinite; }
+.hero .dot.paused { background: #c9d3da; animation: none; }
 /* the sun from the flag, slowly turning */
 .hero .sun {
   position: absolute; right: -40px; top: -40px; width: 300px; height: 300px; opacity: .33;
@@ -66,8 +67,8 @@ header[data-testid="stHeader"] { background: transparent; }
 }
 
 /* ---------- KPI cards ---------- */
-.kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 6px 0 10px; }
-@media (max-width: 900px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+.kpi-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin: 6px 0 10px; }
+@media (max-width: 1000px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .kpi-grid { grid-template-columns: 1fr; } .hero { padding: 30px 22px; } }
 .kpi {
   background: var(--card); border-radius: 20px; padding: 18px 20px; box-shadow: var(--shadow);
@@ -98,7 +99,7 @@ header[data-testid="stHeader"] { background: transparent; }
 
 /* charts sit on white cards */
 [data-testid="stPlotlyChart"] {
-  background: var(--card); border-radius: 20px; padding: 14px 10px 6px; box-shadow: var(--shadow);
+  background: var(--card); border-radius: 20px; padding: 0 10px; box-shadow: var(--shadow);
   animation: fadeUp .7s ease-out both;
 }
 
@@ -133,11 +134,12 @@ def md_inline(text: str) -> str:
     return re.sub(r"`(.+?)`", r"<code>\1</code>", text)
 
 
-def hero(title: str, subtitle: str, badge: str, meta: str) -> str:
+def hero(title: str, subtitle: str, badge: str, meta: str, live: bool = True) -> str:
+    dot = "dot" if live else "dot paused"
     return f"""
 <div class="hero">
   <div class="sun"></div><div class="sun-core"></div>
-  <span class="badge"><span class="dot"></span>{html.escape(badge)}</span>
+  <span class="badge"><span class="{dot}"></span>{html.escape(badge)}</span>
   <h1>{html.escape(title)}</h1>
   <p>{html.escape(subtitle)}</p>
   <div class="meta">{html.escape(meta)}</div>

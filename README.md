@@ -2,9 +2,14 @@
 
 Tracking real food prices in Shymkent vs official CPI (stat.gov.kz).
 
+**Site:** https://shymkent-prices.streamlit.app · **Article (in Russian):** [research/article.md](research/article.md)
+
+> Price collection is paused since 30 December 2026: Glovo refuses the scraper's requests, and this project does not
+> work around that. Data covers 28 September to 29 December 2026 (28 and 29 December are incomplete).
+
 ## Research question
 
-Do everyday grocery prices in Shymkent move the way official inflation statistics say they do?
+Why do people say food prices rise fastest when official statistics show food rising slower than other goods and services?
 
 ## How it works
 
@@ -25,12 +30,19 @@ Do everyday grocery prices in Shymkent move the way official inflation statistic
 
 ## Dashboard
 
-`app.py` is a Streamlit site (Russian / English) that shows:
+`app.py` is a Streamlit site (Kazakh / Russian / English) that shows:
 
-- a daily food price index built from `data/prices.csv` (chained geometric mean of day-to-day price changes)
+- a food price index counted two ways: all products equal, and weighted by household spending
 - price charts for every product
-- a comparison with the official monthly CPI for Shymkent (`data/official_cpi.csv`, food products)
+- a comparison with the official monthly CPI for Shymkent, and store prices next to city average prices
 - auto-generated key findings
+
+| file | what it does |
+|---|---|
+| `indices.py` | index math, used by the site and by the article |
+| `basket.py` | sorts products into food groups, holds the estimated CPI weights |
+| `research/analysis.py` | reproduces every number and chart of the article |
+| `research/weekly_price_log.xlsx` | table for writing down prices by hand once a week |
 
 Run it locally:
 
@@ -42,17 +54,21 @@ streamlit run app.py
 Refresh official statistics (stat.gov.kz publishes at the start of each month):
 
 ```bash
-python update_official_cpi.py
+python update_official_cpi.py      # monthly CPI for Shymkent
+python update_official_weekly.py   # weekly average prices of 31 foods
 ```
 
 ## Planned
 
-- Match products to official CPI categories (food basket of stat.gov.kz) and weight them
-- Add more stores
+- Add official data for December 2026
+- Record prices of 29 basic foods by hand every week
+- Ask Glovo and the store for permission to collect prices
 
 ## Limitations
 
-- Online delivery prices can differ from shelf prices; the index tracks *changes*, not levels.
-- One store is not the whole city; more stores will be added.
+- Online delivery prices can differ from shelf prices.
+- One store is not the whole city.
+- Group weights are estimated from published contributions to inflation and are national, not local.
+- The weighted index depends heavily on a few vegetables.
 
 Data is collected for non-commercial student research.

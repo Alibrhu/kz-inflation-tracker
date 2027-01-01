@@ -99,6 +99,8 @@ month,category,index_mom
 2026-07,all,100.4
 2026-08,all,101.4
 2026-09,all,100
+2026-10,all,100.8
+2026-11,all,100.4
 2018-06,food,99.6
 2018-07,food,98.8
 2018-08,food,100
@@ -199,6 +201,8 @@ month,category,index_mom
 2026-07,food,100.3
 2026-08,food,100.5
 2026-09,food,99.6
+2026-10,food,100.6
+2026-11,food,100
 2018-06,nonfood,100.4
 2018-07,nonfood,100.3
 2018-08,nonfood,100.8
@@ -299,6 +303,8 @@ month,category,index_mom
 2026-07,nonfood,100.5
 2026-08,nonfood,101.5
 2026-09,nonfood,100.3
+2026-10,nonfood,101
+2026-11,nonfood,100.4
 2018-06,services,100.4
 2018-07,services,101.2
 2018-08,services,100.1
@@ -399,3 +405,5 @@ month,category,index_mom
 2026-07,services,100.6
 2026-08,services,103.2
 2026-09,services,100.4
+2026-10,services,100.9
+2026-11,services,101
